@@ -1,0 +1,6 @@
+# Только для Apache: все запросы, кроме реальных файлов, идут в index.php.
+# Со встроенным сервером PHP (php -S) файл не нужен.
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]

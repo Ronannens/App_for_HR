@@ -55,4 +55,12 @@ final class Format
     {
         return number_format($rubles, 0, ',', "\u{00A0}") . "\u{00A0}₽";
     }
+
+    /** Ключ для поиска без учёта регистра и без различия «е»/«ё». */
+    public static function searchKey(?string $value): string
+    {
+        $value = mb_strtolower(trim((string) $value), 'UTF-8');
+
+        return str_replace('ё', 'е', $value);
+    }
 }
