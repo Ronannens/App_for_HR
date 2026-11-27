@@ -9,7 +9,7 @@
 php database/migrate.php --seed
 
 2. Запустить встроенный сервер
-php -S localhost:8000 -t public
+php -S localhost:8080 -t public
 
 Открыть: http://localhost:8000
 
